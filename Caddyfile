@@ -1,38 +1,45 @@
-# Caddyfile for photography portfolio
-# Place at /etc/caddy/Caddyfile on the droplet
+# The heist.studio part of the Caddy config on the droplet.
+# The full server config is in the private infrastructure records.
 
-example.com {
-	root * /var/www/portfolio/dist
+(security) {
+	header {
+		Strict-Transport-Security "max-age=31536000"
+		X-Content-Type-Options nosniff
+		Referrer-Policy strict-origin-when-cross-origin
+		-Server
+	}
+}
+
+heist.studio {
+	root * /var/www/portfolio
+	encode zstd gzip
+	import security
+	header X-Frame-Options DENY
+
+	# Astro writes content-hashed file names only under _assets/. Only those are immutable.
+	route {
+		header /_assets/* Cache-Control "public, max-age=31536000, immutable"
+		header /pitch/_assets/* Cache-Control "public, max-age=31536000, immutable"
+		header ?Cache-Control "public, max-age=3600, must-revalidate"
+	}
+
+	# Same lookup order as the nginx rule: try_files $uri $uri/ $uri.html =404
+	try_files {path} {path}/ {path}.html
 	file_server
 
-	# Compression
-	encode zstd gzip
-
-	# Cache static assets aggressively (fonts, images, CSS, JS)
-	@static {
-		path *.css *.js *.woff2 *.avif *.webp *.jpg *.png *.svg *.ico
-	}
-	header @static Cache-Control "public, max-age=31536000, immutable"
-
-	# Cache HTML for 1 hour
-	@html {
-		path *.html /
-	}
-	header @html Cache-Control "public, max-age=3600, must-revalidate"
-
-	# Security headers
-	header {
-		X-Content-Type-Options nosniff
-		X-Frame-Options DENY
-		Referrer-Policy strict-origin-when-cross-origin
-	}
-
-	# SPA-style fallback for 404
+	# Every error gets the headers. A 404 shows the site's 404 page; other
+	# errors show the status line only.
 	handle_errors {
-		@404 expression {err.status_code} == 404
-		handle @404 {
+		import security
+		header X-Frame-Options DENY
+		header Cache-Control no-cache
+		@missing expression `{err.status_code} == 404`
+		handle @missing {
 			rewrite * /404.html
 			file_server
+		}
+		handle {
+			respond "{err.status_code} {err.status_text}"
 		}
 	}
 }
