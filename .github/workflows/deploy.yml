@@ -60,22 +60,25 @@ jobs:
       # Upload to a staging folder first, then mirror it onto the live folder. The mirror
       # (rsync --delete) removes files the build no longer produces; a plain copy left them public.
       - name: Upload to the staging folder
-        uses: appleboy/scp-action@v0.1.7
+        uses: appleboy/scp-action@917f8b81dfc1ccd331fef9e2d61bdc6c8be94634 # v0.1.7
         with:
           host: ${{ secrets.DROPLET_HOST }}
           username: ${{ secrets.DROPLET_USER }}
           key: ${{ secrets.DROPLET_SSH_KEY }}
+          # The droplet's ED25519 host key. A changed key stops the deploy.
+          fingerprint: SHA256:/BdCUYE4G/zz6UtjhKzVNnxnqjK1lTTiuLLTwY2DHTU
           source: dist/*
           target: portfolio-next
           strip_components: 1
           rm: true
 
-      - name: Publish the staging folder and reload nginx
-        uses: appleboy/ssh-action@v1.0.3
+      - name: Publish the staging folder
+        uses: appleboy/ssh-action@029f5b4aeeeb58fdfe1410a5d17f967dacf36262 # v1.0.3
         with:
           host: ${{ secrets.DROPLET_HOST }}
           username: ${{ secrets.DROPLET_USER }}
           key: ${{ secrets.DROPLET_SSH_KEY }}
+          fingerprint: SHA256:/BdCUYE4G/zz6UtjhKzVNnxnqjK1lTTiuLLTwY2DHTU
           script: |
             set -eu
             NEXT="$HOME/portfolio-next"
@@ -83,4 +86,3 @@ jobs:
             test -f "$NEXT/index.html"
             rsync -a --delete "$NEXT/" /var/www/portfolio/
             rm -rf "$NEXT"
-            sudo systemctl reload nginx

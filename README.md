@@ -1,6 +1,6 @@
 # heist.studio
 
-The photography portfolio of Corbin Heist: documentary stories, each one an MDX file. Astro 5, static output, served by nginx on a DigitalOcean droplet. Images are on DigitalOcean Spaces behind its CDN.
+The photography portfolio of Corbin Heist: documentary stories, each one an MDX file. Astro 5, static output, served by Caddy on a DigitalOcean droplet. Images are on DigitalOcean Spaces behind its CDN.
 
 ## Quick start
 
@@ -160,11 +160,11 @@ The scripts read these from the shell environment. `pnpm everyday` also reads `.
 
 ## Deployment
 
-`.github/workflows/deploy.yml` runs on every push to `main`: install, unit tests, content validation, build (site and decks), Playwright e2e against the build, then upload `dist/` to a staging folder (`~/portfolio-next`) on the droplet, mirror it onto `/var/www/portfolio` with `rsync -a --delete` (so removed pages disappear), and reload nginx. The mirror step stops before touching the live site if the upload has no `index.html`. The droplet needs `rsync`. Pull requests have no CI; run `pnpm build`, `pnpm exec vitest run`, and `pnpm test:e2e:built` before merge.
+`.github/workflows/deploy.yml` runs on every push to `main`: install, unit tests, content validation, build (site and decks), Playwright e2e against the build, then upload `dist/` to a staging folder (`~/portfolio-next`) on the droplet, and mirror it onto `/var/www/portfolio` with `rsync -a --delete` (so removed pages disappear). Caddy serves the new files with no reload. The mirror step stops before touching the live site if the upload has no `index.html`. The droplet needs `rsync`. Pull requests have no CI; run `pnpm build`, `pnpm exec vitest run`, and `pnpm test:e2e:built` before merge.
 
-Repository secrets: `DROPLET_HOST`, `DROPLET_USER`, `DROPLET_SSH_KEY`, `SITE_URL`, `PUBLIC_MAPTILER_KEY`.
+Repository secrets: `DROPLET_HOST`, `DROPLET_USER`, `DROPLET_SSH_KEY`, `SITE_URL`, `PUBLIC_MAPTILER_KEY`. The workflow pins the SHA256 fingerprint of the droplet's ED25519 host key; the deploy stops if the host key does not match. A rebuilt droplet needs a new fingerprint in `deploy.yml`.
 
-nginx serves `/var/www/portfolio` with `try_files $uri $uri/ $uri.html =404` and `error_page 404 /404.html`. The redirects are static HTML pages, so they need no server configuration.
+Caddy serves `/var/www/portfolio` with the `heist.studio` block in `Caddyfile`: `try_files {path} {path}/ {path}.html`, and `/404.html` for a missing page. The redirects are static HTML pages, so they need no server configuration. The full server config is in the private infrastructure records, not in this repository.
 
 ## Work tracking
 
