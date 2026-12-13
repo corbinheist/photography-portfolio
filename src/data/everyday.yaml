@@ -1,6 +1,78 @@
 # The Everyday page (/everyday/), newest first.
 # Written by `pnpm everyday sync` from the Apple Photos album EDC. Do not edit by hand:
 # change the caption in Photos instead. The next sync replaces this file.
+- id: everyday-cad74046-acf0c3
+  url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-cad74046-acf0c3
+  width: 6000
+  height: 4000
+  lqip: data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACQAwCdASoUAA0APzmYvlYvLCajsAgB4CcJYgDCgBs3CC7Y9qrQAN5VrMHgiIylhEjlkMNYLj9qZpo2PxSnr0U0SrEsHwy0Hqadh4/RxDoAAA==
+  alt: Everyday photograph, 12 December 2026
+  exif:
+    camera: RICOH IMAGING COMPANY, LTD.   RICOH GR IIIx HDF
+    focalLength: 26mm
+    aperture: f/5.6
+    shutter: 1/8s
+    iso: 3200
+    date: 2026-12-12
+  date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
+- id: everyday-5c63bc77-928636
+  url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-5c63bc77-928636
+  width: 6000
+  height: 4000
+  lqip: data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYgCdABAasVcMz+xQAP7AClgzQX0RtqjKtuEfebkpeIYkZ7sN+HP0ctfaIPzrdnO/SMgAMC/c5duthPb3GRJ2xcbXnQ1rIAAAAA==
+  alt: Everyday photograph, 12 December 2026
+  exif:
+    camera: RICOH IMAGING COMPANY, LTD.   RICOH GR IIIx HDF
+    focalLength: 26mm
+    aperture: f/5.6
+    shutter: 1/25s
+    iso: 3200
+    date: 2026-12-12
+  date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
+- id: everyday-6470ddec-300015
+  url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-6470ddec-300015
+  width: 4000
+  height: 6000
+  lqip: data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAACwBACdASoUAB4APzmOvFWvKiYjMBgIAeAnCUAYmwDU8+dBLs3jbKDh0V93QHSAAP6PBuMGkDywsNcSEYGmjzvLms3wyVPgbgQZVnaQWXxzDW0Q17ClEhe4+YRRaJuN4wxrJhq0ixCE97q8+KVUfp5Bzyyfa6/A6mPjNXOK/lv79YTHNM8iZ0eKDkbhFtPAAAA=
+  alt: Everyday photograph, 12 December 2026
+  exif:
+    camera: RICOH IMAGING COMPANY, LTD.   RICOH GR IIIx HDF
+    focalLength: 26mm
+    aperture: f/5.6
+    shutter: 1/40s
+    iso: 2000
+    date: 2026-12-12
+  date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
+- id: everyday-30e7fe05-be831e
+  url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-30e7fe05-be831e
+  width: 6000
+  height: 4000
+  lqip: data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQAwCdASoUAA0APzmGuVOvKSWisAgB4CcJYwCsABTUL6turcqgAMShd6psdpl3LFAim+9V/HiyQikTbHEsavG0JrTz1a1NJ0cwwAAA
+  alt: Everyday photograph, 12 December 2026
+  exif:
+    camera: RICOH IMAGING COMPANY, LTD.   RICOH GR IIIx HDF
+    focalLength: 26mm
+    aperture: f/5.6
+    shutter: 1/40s
+    iso: 400
+    date: 2026-12-12
+  date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-94eda450-600a20
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-94eda450-600a20
   width: 6000
