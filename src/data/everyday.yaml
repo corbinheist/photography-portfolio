@@ -15,6 +15,10 @@
     iso: 3200
     date: 2026-12-12
   date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-5c63bc77-928636
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-5c63bc77-928636
   width: 6000
@@ -29,6 +33,10 @@
     iso: 3200
     date: 2026-12-12
   date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-6470ddec-300015
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-6470ddec-300015
   width: 4000
@@ -43,6 +51,10 @@
     iso: 2000
     date: 2026-12-12
   date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-30e7fe05-be831e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-30e7fe05-be831e
   width: 6000
@@ -57,6 +69,10 @@
     iso: 400
     date: 2026-12-12
   date: 2026-12-12
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-94eda450-600a20
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-94eda450-600a20
   width: 6000
@@ -71,6 +87,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-4a1f23b8-26bfe9
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-4a1f23b8-26bfe9
   width: 4000
@@ -85,6 +105,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-2ff3fa0e-377d19
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-2ff3fa0e-377d19
   width: 4000
@@ -99,6 +123,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-4a544114-45555e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-4a544114-45555e
   width: 4000
@@ -113,6 +141,10 @@
     iso: 1600
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-293e11da-96ac75
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-293e11da-96ac75
   width: 4000
@@ -127,6 +159,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-93a0e3ee-b3bd76
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-93a0e3ee-b3bd76
   width: 4000
@@ -141,6 +177,10 @@
     iso: 1250
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-165c21c3-5d93b2
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-165c21c3-5d93b2
   width: 6000
@@ -155,6 +195,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-49cea51a-25748f
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-49cea51a-25748f
   width: 6000
@@ -169,6 +213,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-74a76889-13cf57
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-74a76889-13cf57
   width: 4000
@@ -183,6 +231,10 @@
     iso: 400
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-fa0d5392-ff24d9
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-fa0d5392-ff24d9
   width: 4000
@@ -197,6 +249,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-55159f95-51716e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-55159f95-51716e
   width: 4000
@@ -211,6 +267,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-1356699d-54a31a
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-1356699d-54a31a
   width: 6000
@@ -225,6 +285,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-6ae9e001-2d1526
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-6ae9e001-2d1526
   width: 4000
@@ -239,6 +303,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-a0899f52-c73c89
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-a0899f52-c73c89
   width: 6000
@@ -253,6 +321,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-a5f64e1a-0a4d7f
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-a5f64e1a-0a4d7f
   width: 4000
@@ -267,6 +339,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-ba8a7a1d-0ab9b9
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-ba8a7a1d-0ab9b9
   width: 4000
@@ -281,6 +357,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-697e179c-6d9bb0
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-697e179c-6d9bb0
   width: 6000
@@ -295,6 +375,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-29c18a87-d2e703
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-29c18a87-d2e703
   width: 4000
@@ -309,6 +393,10 @@
     iso: 100
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-f90b582c-6ca277
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-f90b582c-6ca277
   width: 6000
@@ -323,6 +411,10 @@
     iso: 200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-ee7c1069-e2a4f8
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-ee7c1069-e2a4f8
   width: 6000
@@ -337,6 +429,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-e6c67f33-26d56e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-e6c67f33-26d56e
   width: 4000
@@ -351,6 +447,10 @@
     iso: 3200
     date: 2026-12-11
   date: 2026-12-11
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-b6a007cc-ce97c4
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-b6a007cc-ce97c4
   width: 6000
@@ -365,6 +465,10 @@
     iso: 3200
     date: 2026-12-10
   date: 2026-12-10
+  coordinates:
+    latitude: 54.54
+    longitude: 16.54
+  coordinatesSource: location-log
 - id: everyday-027b7a3d-7518ce
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-027b7a3d-7518ce
   width: 4000
@@ -379,6 +483,10 @@
     iso: 3200
     date: 2026-12-10
   date: 2026-12-10
+  coordinates:
+    latitude: 54.54
+    longitude: 16.54
+  coordinatesSource: location-log
 - id: everyday-ecdd8b4e-44e4fb
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-ecdd8b4e-44e4fb
   width: 4000
@@ -393,6 +501,10 @@
     iso: 200
     date: 2026-12-02
   date: 2026-12-02
+  coordinates:
+    latitude: 47.37
+    longitude: 8.54
+  coordinatesSource: location-log
 - id: everyday-5e2fdd2a-ce315e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-5e2fdd2a-ce315e
   width: 4000
@@ -407,6 +519,10 @@
     iso: 100
     date: 2026-12-02
   date: 2026-12-02
+  coordinates:
+    latitude: 47.37
+    longitude: 8.54
+  coordinatesSource: location-log
 - id: everyday-0bb4fada-5ed56b
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-0bb4fada-5ed56b
   width: 4000
@@ -421,6 +537,10 @@
     iso: 400
     date: 2026-12-02
   date: 2026-12-02
+  coordinates:
+    latitude: 47.37
+    longitude: 8.54
+  coordinatesSource: location-log
 - id: everyday-c6a5da05-f5b3f2
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c6a5da05-f5b3f2
   width: 4000
@@ -435,6 +555,10 @@
     iso: 3200
     date: 2026-12-01
   date: 2026-12-01
+  coordinates:
+    latitude: 46.11
+    longitude: 7.93
+  coordinatesSource: location-log
 - id: everyday-4d75fa06-9527de
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-4d75fa06-9527de
   width: 6000
@@ -449,6 +573,10 @@
     iso: 3200
     date: 2026-12-01
   date: 2026-12-01
+  coordinates:
+    latitude: 46.11
+    longitude: 7.93
+  coordinatesSource: location-log
 - id: everyday-4ec5a71d-e04ee4
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-4ec5a71d-e04ee4
   width: 4000
@@ -463,6 +591,10 @@
     iso: 200
     date: 2026-12-01
   date: 2026-12-01
+  coordinates:
+    latitude: 46.11
+    longitude: 7.93
+  coordinatesSource: location-log
 - id: everyday-6945827b-aa1061
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-6945827b-aa1061
   width: 6000
@@ -477,6 +609,10 @@
     iso: 800
     date: 2026-12-01
   date: 2026-12-01
+  coordinates:
+    latitude: 46.11
+    longitude: 7.93
+  coordinatesSource: location-log
 - id: everyday-840e0117-b348c5
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-840e0117-b348c5
   width: 6000
@@ -491,6 +627,10 @@
     iso: 200
     date: 2026-11-29
   date: 2026-11-29
+  coordinates:
+    latitude: 46.11
+    longitude: 7.93
+  coordinatesSource: location-log
 - id: everyday-b44f56e3-4b978c
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-b44f56e3-4b978c
   width: 4000
@@ -505,6 +645,10 @@
     iso: 200
     date: 2026-11-28
   date: 2026-11-28
+  coordinates:
+    latitude: 46.11
+    longitude: 7.93
+  coordinatesSource: location-log
 - id: everyday-fc525e61-67608b
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-fc525e61-67608b
   width: 4000
@@ -519,6 +663,10 @@
     iso: 200
     date: 2026-11-27
   date: 2026-11-27
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-c4bd90ba-2e014d
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c4bd90ba-2e014d
   width: 6000
@@ -533,6 +681,10 @@
     iso: 200
     date: 2026-11-27
   date: 2026-11-27
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-396a7076-d29fcd
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-396a7076-d29fcd
   width: 6000
@@ -547,6 +699,10 @@
     iso: 200
     date: 2026-11-27
   date: 2026-11-27
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-b465be7d-45d27b
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-b465be7d-45d27b
   width: 4000
@@ -561,6 +717,10 @@
     iso: 200
     date: 2026-11-27
   date: 2026-11-27
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-3208dc76-05cf0e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-3208dc76-05cf0e
   width: 6000
@@ -575,6 +735,10 @@
     iso: 3200
     date: 2026-11-25
   date: 2026-11-25
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-060d533c-cc610a
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-060d533c-cc610a
   width: 6000
@@ -589,6 +753,10 @@
     iso: 3200
     date: 2026-11-25
   date: 2026-11-25
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-c42f0f22-329538
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c42f0f22-329538
   width: 4000
@@ -603,6 +771,10 @@
     iso: 3200
     date: 2026-11-25
   date: 2026-11-25
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-c76bf5c4-0d5ef3
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c76bf5c4-0d5ef3
   width: 4000
@@ -617,6 +789,10 @@
     iso: 3200
     date: 2026-11-25
   date: 2026-11-25
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-68b13ebb-206b68
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-68b13ebb-206b68
   width: 4000
@@ -631,6 +807,10 @@
     iso: 3200
     date: 2026-11-25
   date: 2026-11-25
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-a3d01a11-a46dcb
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-a3d01a11-a46dcb
   width: 4000
@@ -645,6 +825,10 @@
     iso: 100
     date: 2026-11-25
   date: 2026-11-25
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-70b87eff-ceccbd
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-70b87eff-ceccbd
   width: 4000
@@ -659,6 +843,10 @@
     iso: 1000
     date: 2026-11-24
   date: 2026-11-24
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-ec6c4a71-8e2da4
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-ec6c4a71-8e2da4
   width: 4000
@@ -673,6 +861,10 @@
     iso: 100
     date: 2026-11-24
   date: 2026-11-24
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-9f52292a-40eb62
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-9f52292a-40eb62
   width: 4000
@@ -687,6 +879,10 @@
     iso: 200
     date: 2026-11-24
   date: 2026-11-24
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-88c18769-7686b4
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-88c18769-7686b4
   width: 4000
@@ -701,6 +897,10 @@
     iso: 500
     date: 2026-11-23
   date: 2026-11-23
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-bebcabc1-c2b525
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-bebcabc1-c2b525
   width: 6000
@@ -715,6 +915,10 @@
     iso: 400
     date: 2026-11-23
   date: 2026-11-23
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-dd768a6f-a3e8aa
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-dd768a6f-a3e8aa
   width: 6000
@@ -729,6 +933,10 @@
     iso: 3200
     date: 2026-11-23
   date: 2026-11-23
+  coordinates:
+    latitude: 46.46
+    longitude: 7.44
+  coordinatesSource: location-log
 - id: everyday-9c814ab0-669851
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-9c814ab0-669851
   width: 6000
@@ -743,6 +951,10 @@
     iso: 1250
     date: 2026-11-22
   date: 2026-11-22
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-45a054ff-bf729c
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-45a054ff-bf729c
   width: 4000
@@ -757,6 +969,10 @@
     iso: 3200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-300a1f44-8d4cbf
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-300a1f44-8d4cbf
   width: 4000
@@ -771,6 +987,10 @@
     iso: 3200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-0c3286f6-3caa66
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-0c3286f6-3caa66
   width: 4000
@@ -785,6 +1005,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-2ace5989-6f627d
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-2ace5989-6f627d
   width: 4000
@@ -799,6 +1023,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-e1da10d1-4fce6d
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-e1da10d1-4fce6d
   width: 4000
@@ -813,6 +1041,10 @@
     iso: 500
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-a7fdeea7-96b829
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-a7fdeea7-96b829
   width: 4000
@@ -827,6 +1059,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-7acc5e95-d32cb9
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-7acc5e95-d32cb9
   width: 6000
@@ -841,6 +1077,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-79aa097d-963c7d
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-79aa097d-963c7d
   width: 6000
@@ -855,6 +1095,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-b6046108-9ab949
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-b6046108-9ab949
   width: 4000
@@ -869,6 +1113,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-cb91a887-345498
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-cb91a887-345498
   width: 4000
@@ -883,6 +1131,10 @@
     iso: 200
     date: 2026-11-21
   date: 2026-11-21
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-38763a66-7924f3
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-38763a66-7924f3
   width: 6000
@@ -897,6 +1149,10 @@
     iso: 3200
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-1e75536c-ddea21
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-1e75536c-ddea21
   width: 4000
@@ -911,6 +1167,10 @@
     iso: 3200
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-e5b485bd-df1a2a
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-e5b485bd-df1a2a
   width: 4000
@@ -925,6 +1185,10 @@
     iso: 3200
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-c81f82d6-170956
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c81f82d6-170956
   width: 4000
@@ -939,6 +1203,10 @@
     iso: 320
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-eac7e837-1a419f
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-eac7e837-1a419f
   width: 4000
@@ -953,6 +1221,10 @@
     iso: 3200
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-30567a09-9c2a3e
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-30567a09-9c2a3e
   width: 6000
@@ -967,6 +1239,10 @@
     iso: 320
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-70d7f2a0-b3e685
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-70d7f2a0-b3e685
   width: 4000
@@ -981,6 +1257,10 @@
     iso: 400
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-bccfaa7f-9701a1
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-bccfaa7f-9701a1
   width: 6000
@@ -995,6 +1275,10 @@
     iso: 3200
     date: 2026-11-20
   date: 2026-11-20
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-fadf9354-5a5449
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-fadf9354-5a5449
   width: 6000
@@ -1009,6 +1293,10 @@
     iso: 3200
     date: 2026-11-19
   date: 2026-11-19
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-c14a74f3-4e1252
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c14a74f3-4e1252
   width: 6000
@@ -1023,6 +1311,10 @@
     iso: 3200
     date: 2026-11-18
   date: 2026-11-18
+  coordinates:
+    latitude: 63.79
+    longitude: 9.37
+  coordinatesSource: location-log
 - id: everyday-ae3b466d-dc0d54
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-ae3b466d-dc0d54
   width: 4000
@@ -1037,6 +1329,10 @@
     iso: 250
     date: 2026-11-18
   date: 2026-11-18
+  coordinates:
+    latitude: 63.79
+    longitude: 9.37
+  coordinatesSource: location-log
 - id: everyday-c317f261-e7b0f2
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-c317f261-e7b0f2
   width: 6000
@@ -1051,6 +1347,10 @@
     iso: 200
     date: 2026-11-18
   date: 2026-11-18
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-b9bbe42a-e3f844
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-b9bbe42a-e3f844
   width: 6000
@@ -1065,6 +1365,10 @@
     iso: 3200
     date: 2026-11-17
   date: 2026-11-17
+  coordinates:
+    latitude: 63.8
+    longitude: 9.43
+  coordinatesSource: location-log
 - id: everyday-96a8f4d9-2c7190
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-96a8f4d9-2c7190
   width: 5567
