@@ -1,6 +1,42 @@
 # The Everyday page (/everyday/), newest first.
 # Written by `pnpm everyday sync` from the Apple Photos album EDC. Do not edit by hand:
 # change the caption in Photos instead. The next sync replaces this file.
+- id: everyday-588f600c-8fb415
+  url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-588f600c-8fb415
+  width: 6000
+  height: 4000
+  lqip: data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAQBACdASoUAA0APzmGulQvKSWjMAgB4CcJZgCdMoACsdK6+ZZ7MXPkAAD+401ADzz5gS9Y5I/Mt5XLUBKjTav7XLahwjZozzqRnwSPtUcFgKsj3NiZ3igFwCmNoAX+pt3Bo1T8lud4AA==
+  alt: Everyday photograph, 14 December 2026
+  exif:
+    camera: RICOH IMAGING COMPANY, LTD.   RICOH GR IIIx HDF
+    focalLength: 26mm
+    aperture: f/5
+    shutter: 1/40s
+    iso: 3200
+    date: 2026-12-14
+  date: 2026-12-14
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
+- id: everyday-104fe512-2f6825
+  url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-104fe512-2f6825
+  width: 4000
+  height: 6000
+  lqip: data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBQCdASoUAB4APzmOuVWvKiWjMBgIAeAnCWQArAMsAMR1F7l5Dbvz/Dl69TzrAegAAP6/lFWVwXUuwgQTRlCYGJQUWpa606I1l0lPdPqqRZLmTa/CH+NrebOB47PQwqv72CFR6t0MG4SlPBNFIPMrnvo8P4P+1xh1yPJhCIC5hsX1VX6NLGEWmAAAAA==
+  alt: Everyday photograph, 14 December 2026
+  exif:
+    camera: RICOH IMAGING COMPANY, LTD.   RICOH GR IIIx HDF
+    focalLength: 26mm
+    aperture: f/5
+    shutter: 1/30s
+    iso: 3200
+    date: 2026-12-14
+  date: 2026-12-14
+  coordinates:
+    latitude: 59.91
+    longitude: 10.75
+  coordinatesSource: location-log
 - id: everyday-cad74046-acf0c3
   url: https://heist-studio.sfo3.cdn.digitaloceanspaces.com/photos/everyday-cad74046-acf0c3
   width: 6000
